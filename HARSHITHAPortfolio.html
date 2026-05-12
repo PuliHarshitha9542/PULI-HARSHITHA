@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PULI HARSHITHA | Portfolio</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#081b29;
+      color:white;
+      line-height:1.6;
+    }
+
+    /* Header */
+    header{
+      position:fixed;
+      width:100%;
+      top:0;
+      left:0;
+      padding:20px 10%;
+      background:#051129;
+      z-index:1000;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-size:28px;
+      color:#0ef;
+      font-weight:bold;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+    }
+
+    nav ul li{
+      margin-left:25px;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active{
+      color:#0ef;
+    }
+
+    section{
+      padding:100px 10%;
+    }
+
+    /* Home */
+    .home{
+      min-height:100vh;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:40px;
+      flex-wrap:wrap;
+    }
+
+    .home-content{
+      flex:1;
+    }
+
+    .home-content h3{
+      font-size:24px;
+    }
+
+    .home-content h1{
+      font-size:55px;
+      color:#0ef;
+      margin:10px 0;
+    }
+
+    .home-content p{
+      max-width:600px;
+      margin:20px 0;
+    }
+
+    .social-icons{
+      margin-top:20px;
+    }
+
+    .social-icons a{
+      color:white;
+      font-size:24px;
+      margin-right:15px;
+      transition:0.3s;
+    }
+
+    .social-icons a:hover{
+      color:#0ef;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      padding:12px 28px;
+      background:#0ef;
+      color:black;
+      text-decoration:none;
+      border-radius:30px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+    }
+
+    .home-image{
+      flex:1;
+      text-align:center;
+    }
+
+    .home-image img{
+      width:320px;
+    }
+
+    /* Titles */
+    .section-title{
+      text-align:center;
+      font-size:38px;
+      margin-bottom:50px;
+      color:#0ef;
+    }
+
+    /* About */
+    .about-container{
+      max-width:900px;
+      margin:auto;
+      text-align:center;
+      font-size:18px;
+    }
+
+    .about-container p{
+      margin-bottom:20px;
+    }
+
+    /* Skills */
+    .skills-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:25px;
+    }
+
+    .skill-card{
+      background:#112e42;
+      padding:30px;
+      border-radius:12px;
+      text-align:center;
+      transition:0.3s;
+    }
+
+    .skill-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .skill-card i{
+      font-size:50px;
+      color:#0ef;
+      margin-bottom:15px;
+    }
+
+    /* Projects */
+    .project-card{
+      background:#112e42;
+      padding:30px;
+      border-radius:12px;
+      max-width:900px;
+      margin:auto;
+    }
+
+    .project-card ul{
+      margin-top:15px;
+      padding-left:20px;
+    }
+
+    /* Education */
+    .edu-card{
+      background:#112e42;
+      padding:25px;
+      border-radius:12px;
+      margin-bottom:20px;
+    }
+
+    /* Contact */
+    .contact-container{
+      max-width:700px;
+      margin:auto;
+      text-align:center;
+    }
+
+    .contact-container p{
+      margin:15px 0;
+      font-size:18px;
+    }
+
+    .contact-container i{
+      color:#0ef;
+      margin-right:10px;
+    }
+
+    /* Footer */
+    footer{
+      background:#051129;
+      text-align:center;
+      padding:20px;
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+
+      nav ul{
+        display:none;
+      }
+
+      .home{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .home-content h1{
+        font-size:40px;
+      }
+
+      .home-image img{
+        width:230px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <div class="logo">PULI HARSHITHA</div>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section class="home" id="home">
+
+    <div class="home-content">
+      <h3>Hello, It's Me</h3>
+      <h1>PULI HARSHITHA</h1>
+      <h3>AI & Data Science Student</h3>
+
+      <p>
+        Computer Science Engineering student specializing in Artificial
+        Intelligence and Data Science with knowledge of Python, SQL,
+        HTML, CSS, and JavaScript.
+      </p>
+
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/puli-harshitha-11b060301 " target="_blank">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+        <a href="https://github.com/PuliHarshitha9542" target="_blank">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="mailto:puliharshitha208@gmail.com">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+
+      <a href="#" class="btn">Download Resume</a>
+    </div>
+
+    <div class="home-image">
+      <img src="https://cdn-icons-png.flaticon.com/512/6997/6997662.png"
+        alt="profile">
+    </div>
+
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-container">
+      <p>
+        I am a passionate and hardworking Computer Science Engineering
+        student specializing in AI & Data Science.
+      </p>
+
+      <p>
+        Interested in Machine Learning, Data Analysis, and Software
+        Development. Looking for internship opportunities to apply
+        technical and analytical skills in real-world projects.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills-container">
+
+      <div class="skill-card">
+        <i class="fa-brands fa-python"></i>
+        <h3>Python</h3>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-brands fa-html5"></i>
+        <h3>HTML</h3>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-brands fa-css3-alt"></i>
+        <h3>CSS</h3>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-brands fa-js"></i>
+        <h3>JavaScript</h3>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-solid fa-database"></i>
+        <h3>SQL</h3>
+      </div>
+
+      <div class="skill-card">
+        <i class="fa-brands fa-git-alt"></i>
+        <h3>Git & GitHub</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-card">
+
+      <h3>Personal Portfolio Website</h3>
+
+      <p>
+        Developed a responsive personal portfolio website using HTML,
+        CSS, and JavaScript with a clean and user-friendly interface.
+      </p>
+
+      <ul>
+        <li>Responsive design for mobile, tablet, and desktop</li>
+        <li>Used Flexbox and Grid layouts</li>
+        <li>Modern and interactive UI</li>
+      </ul>
+
+    </div>
+
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+
+    <h2 class="section-title">Education</h2>
+
+    <div class="edu-card">
+      <h3>B.Tech - CSE (AI & Data Science)</h3>
+      <p>Siddharth Institute of Engineering and Technology</p>
+      <span>2023 - 2027 | 80%</span>
+    </div>
+
+    <div class="edu-card">
+      <h3>Intermediate</h3>
+      <p>Sri Chaitanya Junior College</p>
+      <span>2021 - 2023 | 80%</span>
+    </div>
+
+    <div class="edu-card">
+      <h3>Matriculation</h3>
+      <p>Sri Seshachalam EM High School</p>
+      <span>2020 - 2021 | 98% CGPA</span>
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-container">
+      <p>
+        <i class="fa-solid fa-phone"></i>
+        +91 8317671747
+      </p>
+
+      <p>
+        <i class="fa-solid fa-envelope"></i>
+        puliharshitha208@gmail.com
+      </p>
+
+      <p>
+        <i class="fa-solid fa-location-dot"></i>
+        Andhra Pradesh, India
+      </p>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 PULI HARSHITHA | All Rights Reserved</p>
+  </footer>
+
+  <script>
+
+    // Smooth Scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+
+      anchor.addEventListener('click', function(e) {
+
+        e.preventDefault();
+
+        document.querySelector(this.getAttribute('href'))
+        .scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+
+    // Active Navbar
+    const sections = document.querySelectorAll("section");
+    const navLinks = document.querySelectorAll("nav ul li a");
+
+    window.addEventListener("scroll", () => {
+
+      let current = "";
+
+      sections.forEach(section => {
+
+        const sectionTop = section.offsetTop;
+
+        if(pageYOffset >= sectionTop - 200){
+          current = section.getAttribute("id");
+        }
+      });
+
+      navLinks.forEach(link => {
+
+        link.classList.remove("active");
+
+        if(link.getAttribute("href").includes(current)){
+          link.classList.add("active");
+        }
+      });
+    });
+
+  </script>
+
+</body>
+</html>
